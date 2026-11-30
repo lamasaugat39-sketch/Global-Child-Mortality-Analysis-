@@ -1,8 +1,0 @@
-tsx_symbol,role,n_months,ann_vol
-SRU.UN,target,136,0.1866
-CHP.UN,peer,136,0.1407
-CRT.UN,peer,136,0.1552
-REI.UN,peer,136,0.2005
-FCR.UN,peer,136,0.2089
-XRE,sector_benchmark,136,0.1635
-^GSPTSE,equity_benchmark,136,0.1268

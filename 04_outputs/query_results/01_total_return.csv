@@ -1,8 +1,0 @@
-tsx_symbol,name,role,window_start,window_end,n_months,total_return,cagr
-SRU.UN,SmartCentres Real Estate Investment Trust,target,2015-08-31,2026-11-30,136,0.9276,0.0596
-CRT.UN,CT Real Estate Investment Trust,peer,2015-08-31,2026-11-30,136,1.719,0.0923
-CHP.UN,Choice Properties Real Estate Investment Trust,peer,2015-08-31,2026-11-30,136,1.5422,0.0858
-FCR.UN,First Capital Real Estate Investment Trust,peer,2015-08-31,2026-11-30,136,1.0817,0.0668
-REI.UN,RioCan Real Estate Investment Trust,peer,2015-08-31,2026-11-30,136,0.5755,0.0409
-XRE,iShares S&P/TSX Capped REIT Index ETF,sector_benchmark,2015-08-31,2026-11-30,136,0.6786,0.0468
-^GSPTSE,S&P/TSX Composite Index,equity_benchmark,2015-08-31,2026-11-30,136,1.408,0.0806
