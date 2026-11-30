@@ -1,8 +1,0 @@
-yahoo_ticker,name,role,exchange,tsx_symbol
-SRU-UN.TO,SmartCentres Real Estate Investment Trust,target,TSX,SRU.UN
-REI-UN.TO,RioCan Real Estate Investment Trust,peer,TSX,REI.UN
-CHP-UN.TO,Choice Properties Real Estate Investment Trust,peer,TSX,CHP.UN
-FCR-UN.TO,First Capital Real Estate Investment Trust,peer,TSX,FCR.UN
-CRT-UN.TO,CT Real Estate Investment Trust,peer,TSX,CRT.UN
-XRE.TO,iShares S&P/TSX Capped REIT Index ETF,sector_benchmark,TSX,XRE
-^GSPTSE,S&P/TSX Composite Index,equity_benchmark,TSX,TXCX
