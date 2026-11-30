@@ -1,0 +1,20 @@
+digraph smartcentres_reit {
+    graph [rankdir=LR, bgcolor="white", fontname="Helvetica", fontsize=12, label="smartcentres_reit — entity relationship diagram", labelloc=t];
+    node [shape=record, fontname="Helvetica", fontsize=10, style="filled", fillcolor="#F7F4EE", color="#2C3E50"];
+    edge [color="#2C3E50", arrowsize=0.7];
+
+    reit [fillcolor="#E8F1F8", label="{reit|reit_id PK\lyahoo_ticker UK\ltsx_symbol UK\lname\lrole\lexchange\l}"];
+    daily_price [label="{daily_price|price_id PK\lreit_id FK\lprice_date\lopen/high/low/close\ladj_close\lvolume\ldaily_price_return\ldaily_total_return\lgap_flag\l}"];
+    dividend [label="{dividend|dividend_id PK\lreit_id FK\lex_date\lamount\l}"];
+    monthly_metrics [label="{monthly_metrics|monthly_id PK\lreit_id FK\lmonth_end\lclose_price\lmonthly_total_return\lwealth_index\lcumul_total_return\ltrailing_12m_yield\l}"];
+    fundamentals [label="{fundamentals|fund_id PK\lreit_id FK\las_of_date\lperiod_type\lmetric\lvalue\lunit\lsource_url\ldocument_date\l}"];
+    sector_snapshot [label="{sector_snapshot|snapshot_id PK\lreit_id FK (nullable)\lsource\las_of_date\lreit_name\ltsx_symbol\lshare_price\lyield_pct\l}"];
+    macro_daily [fillcolor="#EEF6EE", label="{macro_daily|macro_date PK\lpolicy_rate\lyld_5y\lyld_10y\lfx_usdcad\lfx_source\l}"];
+    macro_monthly [fillcolor="#EEF6EE", label="{macro_monthly|month_end PK\lpolicy_rate\lyld_5y\lyld_10y\lfx_usdcad\lcpi_index\lcpi_yoy\l}"];
+
+    reit -> daily_price [headlabel=" 1:N"];
+    reit -> dividend [headlabel=" 1:N"];
+    reit -> monthly_metrics [headlabel=" 1:N"];
+    reit -> fundamentals [headlabel=" 1:N"];
+    reit -> sector_snapshot [headlabel=" 1:N (optional)"];
+}

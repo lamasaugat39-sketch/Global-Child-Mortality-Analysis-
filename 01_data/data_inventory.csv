@@ -1,0 +1,89 @@
+relative_path,file_type,bytes,row_count,column_count,date_min,date_max,columns,notes
+01_data/raw/boc/boc_daily_long.csv,csv,340636,11502,3,2015-01-01,2026-11-26,date; series_id; value,
+01_data/raw/boc/boc_daily_wide.csv,csv,95295,3094,5,2015-01-01,2026-11-26,date; V39079; BD.CDN.5YR.DQ.YLD; BD.CDN.10YR.DQ.YLD; FXUSDCAD,
+01_data/raw/boc/boc_fx_combined.csv,csv,212503,3094,6,2015-01-01,2026-11-26,date; FXUSDCAD; usd_cad_noon; usd_cad; fx_source_series; note,
+01_data/raw/boc/boc_fx_iexe0101_noon.csv,csv,10426,582,2,2015-01-02,2017-04-28,date; IEXE0101,
+01_data/raw/boc/boc_monthly_long.csv,csv,9111,284,3,2015-01-01,2026-10-01,date; series_id; value,
+01_data/raw/boc/boc_monthly_wide.csv,csv,3021,142,3,2015-01-01,2026-10-01,date; V41690973; STATIC_TOTALCPICHANGE,
+01_data/raw/smartcentres/analyst_coverage.csv,csv,1378,10,6,,,firm; name; phone; email; source_url; retrieved_at_ist,
+01_data/raw/smartcentres/distributions_2026.csv,csv,1302,11,6,2026-01-30,2026-11-30,period; record_date; payable_date; amount_cad_per_unit; source_url; retrieved_at_ist,
+01_data/raw/smartcentres/document_index.csv,csv,2681,9,13,,,filename; url; label; period; path; bytes; status; content_type; text_pages; text_page_errors; text_text_bytes; text_ok; retrieved_at_ist,
+01_data/raw/smartcentres/fundamentals_official.csv,csv,20021,64,11,2023-12-31,2026-11-28,as_of_date; period_type; metric; value; unit; source_document; source_url; source_location; document_date; retrieved_at_ist; notes,
+01_data/raw/smartcentres/ir_page_metrics.csv,csv,3301,8,8,,,metric; value; unit; period_or_as_of; source_url; source_location; retrieved_at_ist; notes,
+01_data/raw/wowa/canadian_reits_table.csv,csv,4319,35,9,,,REIT; Symbol (TSX); Type; Share Price; Market Cap; Yield; source_table_index; retrieved_at_ist; source_url,
+01_data/raw/wowa/table_1.csv,csv,905,6,5,,,REIT Type; Standard Holdings; source_table_index; retrieved_at_ist; source_url,
+01_data/raw/wowa/table_2.csv,csv,775,6,7,,,Name; Dividend; Yield; MER; source_table_index; retrieved_at_ist; source_url,
+01_data/raw/wowa/table_3.csv,csv,394,3,6,,,Name; Total 5-Year Simple Return; MER; source_table_index; retrieved_at_ist; source_url,
+01_data/raw/yfinance/CHP-UN.TO/balance_sheet_annual_wide.csv,csv,4412,64,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/CHP-UN.TO/balance_sheet_quarterly_wide.csv,csv,4649,55,7,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-06-30; 2025-03-31,
+01_data/raw/yfinance/CHP-UN.TO/cashflow_annual_wide.csv,csv,4040,57,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/CHP-UN.TO/cashflow_quarterly_wide.csv,csv,4102,49,8,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-09-30; 2025-06-30; 2025-03-31,
+01_data/raw/yfinance/CHP-UN.TO/dividends.csv,csv,10529,159,4,,,ticker; date; value; retrieved_at_ist,Could not parse as tabular CSV: Mixed timezones detected. Pass utc=True in to_datetime or tz='UTC' in DatetimeIndex to convert to a common timezone.
+01_data/raw/yfinance/CHP-UN.TO/financials_long.csv,csv,203909,1907,7,2021-12-31,2026-09-30,ticker; statement; frequency; line_item; period_end; value; retrieved_at_ist,
+01_data/raw/yfinance/CHP-UN.TO/income_annual_wide.csv,csv,3818,53,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/CHP-UN.TO/income_quarterly_wide.csv,csv,4308,52,8,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-09-30; 2025-06-30; 2025-03-31,
+01_data/raw/yfinance/CHP-UN.TO/info.json,json,9027,,,,,,"JSON object with keys: address1, address2, city, state, zip, country, phone, fax, website, industry, industryKey, industryDisp, sector, sectorKey, sectorDisp, longBusinessSummary, companyOfficers, auditRisk, boardRisk, compensationRisk"
+01_data/raw/yfinance/CHP-UN.TO/ohlcv_daily.csv,csv,511200,3363,11,2013-07-05,2026-11-27,ticker; date; open; high; low; close; adj_close; volume; dividends; stock_splits; retrieved_at_ist,
+01_data/raw/yfinance/CHP-UN.TO/splits.csv,csv,101,1,4,2020-12-30,2020-12-30,ticker; date; value; retrieved_at_ist,
+01_data/raw/yfinance/CRT-UN.TO/balance_sheet_annual_wide.csv,csv,3263,46,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/CRT-UN.TO/balance_sheet_quarterly_wide.csv,csv,3651,43,6,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-06-30,
+01_data/raw/yfinance/CRT-UN.TO/cashflow_annual_wide.csv,csv,3172,44,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/CRT-UN.TO/cashflow_quarterly_wide.csv,csv,3406,41,7,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-06-30; 2025-03-31,
+01_data/raw/yfinance/CRT-UN.TO/dividends.csv,csv,10121,153,4,,,ticker; date; value; retrieved_at_ist,Could not parse as tabular CSV: Mixed timezones detected. Pass utc=True in to_datetime or tz='UTC' in DatetimeIndex to convert to a common timezone.
+01_data/raw/yfinance/CRT-UN.TO/financials_long.csv,csv,142527,1331,7,2021-12-31,2026-09-30,ticker; statement; frequency; line_item; period_end; value; retrieved_at_ist,
+01_data/raw/yfinance/CRT-UN.TO/income_annual_wide.csv,csv,2927,42,5,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31,
+01_data/raw/yfinance/CRT-UN.TO/income_quarterly_wide.csv,csv,3378,42,7,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-09-30; 2025-06-30,
+01_data/raw/yfinance/CRT-UN.TO/info.json,json,8114,,,,,,"JSON object with keys: address1, address2, city, state, zip, country, phone, fax, website, industry, industryKey, industryDisp, sector, sectorKey, sectorDisp, longBusinessSummary, fullTimeEmployees, companyOfficers, auditRisk, boardRisk"
+01_data/raw/yfinance/CRT-UN.TO/ohlcv_daily.csv,csv,491275,3285,11,2013-10-24,2026-11-27,ticker; date; open; high; low; close; adj_close; volume; dividends; stock_splits; retrieved_at_ist,
+01_data/raw/yfinance/CRT-UN.TO/splits.csv,csv,35,0,4,,,ticker; date; value; retrieved_at_ist,
+01_data/raw/yfinance/FCR-UN.TO/balance_sheet_annual_wide.csv,csv,5850,84,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/FCR-UN.TO/balance_sheet_quarterly_wide.csv,csv,6544,80,6,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-06-30,
+01_data/raw/yfinance/FCR-UN.TO/cashflow_annual_wide.csv,csv,4115,58,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/FCR-UN.TO/cashflow_quarterly_wide.csv,csv,4445,55,8,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-09-30; 2025-06-30; 2025-03-31,
+01_data/raw/yfinance/FCR-UN.TO/dividends.csv,csv,10047,152,4,,,ticker; date; value; retrieved_at_ist,Could not parse as tabular CSV: Mixed timezones detected. Pass utc=True in to_datetime or tz='UTC' in DatetimeIndex to convert to a common timezone.
+01_data/raw/yfinance/FCR-UN.TO/financials_long.csv,csv,227092,2112,7,2021-12-31,2026-09-30,ticker; statement; frequency; line_item; period_end; value; retrieved_at_ist,
+01_data/raw/yfinance/FCR-UN.TO/income_annual_wide.csv,csv,3993,55,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/FCR-UN.TO/income_quarterly_wide.csv,csv,4481,57,7,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-09-30; 2025-06-30,
+01_data/raw/yfinance/FCR-UN.TO/info.json,json,9214,,,,,,"JSON object with keys: address1, address2, city, state, zip, country, phone, fax, website, industry, industryKey, industryDisp, sector, sectorKey, sectorDisp, longBusinessSummary, fullTimeEmployees, companyOfficers, auditRisk, boardRisk"
+01_data/raw/yfinance/FCR-UN.TO/ohlcv_daily.csv,csv,869671,6111,11,2002-07-30,2026-11-27,ticker; date; open; high; low; close; adj_close; volume; dividends; stock_splits; retrieved_at_ist,
+01_data/raw/yfinance/FCR-UN.TO/splits.csv,csv,99,1,4,2010-05-25,2010-05-25,ticker; date; value; retrieved_at_ist,
+01_data/raw/yfinance/INDEX_GSPTSE/dividends.csv,csv,35,0,4,,,ticker; date; value; retrieved_at_ist,
+01_data/raw/yfinance/INDEX_GSPTSE/financials_long.csv,csv,71,0,7,,,ticker; statement; frequency; line_item; period_end; value; retrieved_at_ist,
+01_data/raw/yfinance/INDEX_GSPTSE/info.json,json,2370,,,,,,"JSON object with keys: maxAge, priceHint, previousClose, open, dayLow, dayHigh, regularMarketPreviousClose, regularMarketOpen, regularMarketDayLow, regularMarketDayHigh, volume, regularMarketVolume, averageVolume, averageVolume10days, averageDailyVolume10Day, bid, ask, bidSize, askSize, fiftyTwoWeekLow"
+01_data/raw/yfinance/INDEX_GSPTSE/ohlcv_daily.csv,csv,1590262,11906,11,1979-06-29,2026-11-27,ticker; date; open; high; low; close; adj_close; volume; dividends; stock_splits; retrieved_at_ist,
+01_data/raw/yfinance/INDEX_GSPTSE/splits.csv,csv,35,0,4,,,ticker; date; value; retrieved_at_ist,
+01_data/raw/yfinance/REI-UN.TO/balance_sheet_annual_wide.csv,csv,5191,73,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/REI-UN.TO/balance_sheet_quarterly_wide.csv,csv,5613,68,8,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-09-30; 2025-06-30; 2025-03-31,
+01_data/raw/yfinance/REI-UN.TO/cashflow_annual_wide.csv,csv,4247,61,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/REI-UN.TO/cashflow_quarterly_wide.csv,csv,4007,49,8,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-09-30; 2025-06-30; 2025-03-31,
+01_data/raw/yfinance/REI-UN.TO/dividends.csv,csv,25978,392,4,,,ticker; date; value; retrieved_at_ist,Could not parse as tabular CSV: Mixed timezones detected. Pass utc=True in to_datetime or tz='UTC' in DatetimeIndex to convert to a common timezone.
+01_data/raw/yfinance/REI-UN.TO/financials_long.csv,csv,225619,2111,7,2021-12-31,2026-09-30,ticker; statement; frequency; line_item; period_end; value; retrieved_at_ist,
+01_data/raw/yfinance/REI-UN.TO/income_annual_wide.csv,csv,3736,53,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/REI-UN.TO/income_quarterly_wide.csv,csv,4181,51,8,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-09-30; 2025-06-30; 2025-03-31,
+01_data/raw/yfinance/REI-UN.TO/info.json,json,8602,,,,,,"JSON object with keys: address1, address2, city, state, zip, country, phone, fax, website, industry, industryKey, industryDisp, sector, sectorKey, sectorDisp, longBusinessSummary, fullTimeEmployees, companyOfficers, auditRisk, boardRisk"
+01_data/raw/yfinance/REI-UN.TO/ohlcv_daily.csv,csv,1141462,7767,11,1996-04-25,2026-11-27,ticker; date; open; high; low; close; adj_close; volume; dividends; stock_splits; retrieved_at_ist,
+01_data/raw/yfinance/REI-UN.TO/splits.csv,csv,99,1,4,1998-02-10,1998-02-10,ticker; date; value; retrieved_at_ist,
+01_data/raw/yfinance/SRU-UN.TO/balance_sheet_annual_wide.csv,csv,5279,76,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/SRU-UN.TO/balance_sheet_quarterly_wide.csv,csv,5854,72,8,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-09-30; 2025-06-30; 2025-03-31,
+01_data/raw/yfinance/SRU-UN.TO/cashflow_annual_wide.csv,csv,3988,55,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/SRU-UN.TO/cashflow_quarterly_wide.csv,csv,4382,52,8,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-09-30; 2025-06-30; 2025-03-31,
+01_data/raw/yfinance/SRU-UN.TO/dividends.csv,csv,18101,274,4,,,ticker; date; value; retrieved_at_ist,Could not parse as tabular CSV: Mixed timezones detected. Pass utc=True in to_datetime or tz='UTC' in DatetimeIndex to convert to a common timezone.
+01_data/raw/yfinance/SRU-UN.TO/financials_long.csv,csv,222625,2077,7,2021-12-31,2026-09-30,ticker; statement; frequency; line_item; period_end; value; retrieved_at_ist,
+01_data/raw/yfinance/SRU-UN.TO/income_annual_wide.csv,csv,3702,52,6,,,Unnamed: 0; 2025-12-31; 2024-12-31; 2023-12-31; 2022-12-31; 2021-12-31,
+01_data/raw/yfinance/SRU-UN.TO/income_quarterly_wide.csv,csv,4001,49,7,,,Unnamed: 0; 2026-09-30; 2026-06-30; 2026-03-31; 2025-12-31; 2025-09-30; 2025-06-30,
+01_data/raw/yfinance/SRU-UN.TO/info.json,json,8558,,,,,,"JSON object with keys: address1, city, state, zip, country, phone, fax, website, industry, industryKey, industryDisp, sector, sectorKey, sectorDisp, longBusinessSummary, companyOfficers, auditRisk, boardRisk, compensationRisk, shareHolderRightsRisk"
+01_data/raw/yfinance/SRU-UN.TO/ohlcv_daily.csv,csv,859357,5793,11,2003-10-09,2026-11-27,ticker; date; open; high; low; close; adj_close; volume; dividends; stock_splits; retrieved_at_ist,
+01_data/raw/yfinance/SRU-UN.TO/splits.csv,csv,35,0,4,,,ticker; date; value; retrieved_at_ist,
+01_data/raw/yfinance/XRE.TO/dividends.csv,csv,14371,228,4,,,ticker; date; value; retrieved_at_ist,Could not parse as tabular CSV: Mixed timezones detected. Pass utc=True in to_datetime or tz='UTC' in DatetimeIndex to convert to a common timezone.
+01_data/raw/yfinance/XRE.TO/financials_long.csv,csv,71,0,7,,,ticker; statement; frequency; line_item; period_end; value; retrieved_at_ist,
+01_data/raw/yfinance/XRE.TO/info.json,json,3053,,,,,,"JSON object with keys: phone, companyOfficers, executiveTeam, maxAge, priceHint, previousClose, open, dayLow, dayHigh, regularMarketPreviousClose, regularMarketOpen, regularMarketDayLow, regularMarketDayHigh, trailingPE, volume, regularMarketVolume, averageVolume, averageVolume10days, averageDailyVolume10Day, bid"
+01_data/raw/yfinance/XRE.TO/ohlcv_daily.csv,csv,926004,6054,12,2002-10-22,2026-11-27,ticker; date; open; high; low; close; adj_close; volume; dividends; stock_splits; capital_gains; retrieved_at_ist,
+01_data/raw/yfinance/XRE.TO/splits.csv,csv,98,1,4,2021-12-30,2021-12-30,ticker; date; value; retrieved_at_ist,
+01_data/raw/yfinance/all_dividends.csv,csv,88972,1358,4,,,ticker; date; value; retrieved_at_ist,Could not parse as tabular CSV: Mixed timezones detected. Pass utc=True in to_datetime or tz='UTC' in DatetimeIndex to convert to a common timezone.
+01_data/raw/yfinance/all_financials_long.csv,csv,1021488,9538,7,2021-12-31,2026-09-30,ticker; statement; frequency; line_item; period_end; value; retrieved_at_ist,
+01_data/raw/yfinance/all_ohlcv_daily.csv,csv,6426922,44279,12,1979-06-29,2026-11-27,ticker; date; open; high; low; close; adj_close; volume; dividends; stock_splits; retrieved_at_ist; capital_gains,
+01_data/raw/yfinance/all_ohlcv_daily_from_2015.csv,csv,3118358,20906,12,2015-01-02,2026-11-27,ticker; date; open; high; low; close; adj_close; volume; dividends; stock_splits; retrieved_at_ist; capital_gains,
+01_data/raw/yfinance/all_splits.csv,csv,292,4,4,,,ticker; date; value; retrieved_at_ist,Could not parse as tabular CSV: Mixed timezones detected. Pass utc=True in to_datetime or tz='UTC' in DatetimeIndex to convert to a common timezone.
+01_data/raw/yfinance/info_snapshot.csv,csv,8607,7,66,1970-01-01,1970-01-01,ticker; name; role; symbol; shortName; longName; quoteType; currency; exchange; fullExchangeName; marketCap; enterpriseValue; currentPrice; regularMarketPrice; previousClose; open; dayHigh; dayLow; fiftyTwoWeekHigh; fiftyTwoWeekLow; fiftyDayAverage; twoHundredDayAverage; volume; averageVolume; averageDailyVolume10Day; dividendYield; yield; trailingAnnualDividendRate; trailingAnnualDividendYield; dividendRate; exDividendDate; lastDividendValue; lastDividendDate; payoutRatio; beta; trailingPE; forwardPE; priceToBook; bookValue; enterpriseToRevenue,
+01_data/raw/yfinance/info_snapshot.json,json,18143,7,,,,,JSON array
+01_data/raw/yfinance/tickers.csv,csv,503,7,5,,,yahoo_ticker; name; role; exchange; tsx_symbol,
