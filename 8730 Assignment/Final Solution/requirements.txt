@@ -1,0 +1,20 @@
+# Notebooks and analysis
+pandas>=2.0
+numpy>=1.26
+openpyxl>=3.1
+sqlalchemy>=2.0
+pymysql>=1.1
+cryptography>=42.0
+matplotlib>=3.8
+seaborn>=0.13
+jupyter>=1.0
+nbconvert>=7.16
+ipykernel>=6.29
+python-dotenv>=1.0
+
+# Data collection (code/collect_*.py)
+yfinance>=0.2
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+html5lib>=1.1
